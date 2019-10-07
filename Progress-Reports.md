@@ -1,13 +1,14 @@
-# 12/01/2014 Boxes of Boxes
-Initial tests to see if a grid of random-sized boxes would connect correctly, revealed issues with misalignment of walls and "empty air" (the blocks that are excavated prior to building a room) between them.
+# 10/08/2019 Starting to work on that castle
+It's not necessary to constrain the volume of the room after you've cleared the space. This way I can have the foundation stretch all the way down until it reaches the ground.
+Also writing code in the beautiful Kotlin now!
+![](https://drive.google.com/uc?id=1VkRW17dYlzsk3C77ncX9YCgwlpHZWoGd)
 
-![](https://drive.google.com/uc?id=1eF114Kdkn8hfSxA8g0hqk7Z8YJvEjl-O)
 
 # 12/02/2015 Random Maze
 Testing random corridors connecting to each other. Branch corridors are added with some probability, and often cascade into infinity.
 [![Video demo on YouTube](https://img.youtube.com/vi/7t_LRqUyUAk/0.jpg)](https://www.youtube.com/watch?v=7t_LRqUyUAk)
 
-# 10/08/2019 Starting to work on that castle
-It's not necessary to constrain the volume of the room after you've cleared the space. This way I can have the foundation stretch all the way down until it reaches the ground.
-Also writing code in the beautiful Kotlin now!
-![](https://drive.google.com/uc?id=1VkRW17dYlzsk3C77ncX9YCgwlpHZWoGd)
+
+# 12/01/2014 Boxes of Boxes
+Initial tests to see if a grid of random-sized boxes would connect correctly, revealed issues with misalignment of walls and "empty air" (the blocks that are excavated prior to building a room) between them.
+![](https://drive.google.com/uc?id=1eF114Kdkn8hfSxA8g0hqk7Z8YJvEjl-O)
