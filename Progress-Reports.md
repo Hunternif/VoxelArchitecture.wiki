@@ -1,3 +1,6 @@
+# 10/09/2019 Snapshot tests
+![](https://drive.google.com/uc?id=15ZN2S97nXOrfoDkjfQLlGWKsTc0NLjtP)
+
 # 10/08/2019 Starting to work on that castle
 It's not necessary to constrain the volume of the room after you've cleared the space. This way I can have the foundation stretch all the way down until it reaches the ground.
 Also writing code in the beautiful Kotlin now!
