@@ -1,3 +1,7 @@
+# 10/23/2019 Detecting mountains in a world
+Heightmaps produced by the nifty "Radar" item. Need to improve the detection algorithm so that it captures more of the mountain, and doesn't think that flat land is a mountain.
+![](https://drive.google.com/uc?id=1btI3lCUf-kXWyizOoTy2GIIN-ZrXC9ry)
+
 # 10/09/2019 Snapshot tests
 ![](https://drive.google.com/uc?id=15ZN2S97nXOrfoDkjfQLlGWKsTc0NLjtP)
 
