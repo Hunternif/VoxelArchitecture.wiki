@@ -1,5 +1,7 @@
 Welcome to the VoxelArchitecture wiki!
 
-[Thoughts for How This Should Work](Thoughts)
+[Definitions](Definitions) - a mathematical guide to my voxel space.
 
-[Progress Reports](Progress-Reports)
+[Thoughts for How This Should Work](Thoughts) - rambling about some old ideas.
+
+[Progress Reports](Progress-Reports) - cool screenshots, updated irregularly.
