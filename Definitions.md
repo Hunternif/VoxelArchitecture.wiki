@@ -18,7 +18,7 @@ At the planning stage, coordinates are floating-point 3d vectors.
 But ultimately all structures will be built into a voxel world where coordinates are _integer_ 3d vectors.
 Bridging this gap can be confusing. I use 2 conventions for measuring the voxel space: **"centric"** and **"natural"**.
 
-#### 1. "Centric" position and distance
+### 1. "Centric" position and distance
 Think of voxel blocks as points in 3d space, where every integer point corresponds to a center of a block.
 This convention defines how to position blocks in space and a how to measure distance between them.
 It should be used by default, unless otherwise specified.
@@ -31,8 +31,8 @@ It should be used by default, unless otherwise specified.
 1 block of wall, 1 block of empty space, 1 block of wall.
 
 
-#### 2. "Natural" distance
-This is how a normal sane person would measure buildings in Minecraft.
-This convention should only used to measure distances at the building stage, e.g. when describing the size of crenellations on a castle wall.
+### 2. "Natural" distance
+This is how a normal sane person would measure buildings in Minecraft: "if it uses 2 blocks to build, its size is 2".
+This convention should only used to measure distances, not position! It's useful at the building stage, when describing the size of details like crenellations on a castle wall.
 
 > The room of "centric" size 2 (described above) will have a "natural" size 3.
