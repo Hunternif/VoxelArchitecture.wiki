@@ -3,6 +3,11 @@ Inspired by Zivbot's [Grand Castle Generator](https://www.thingiverse.com/thing:
 
 ![](https://drive.google.com/uc?id=1oqBHxakVL4OZP_8bPHoMnYN5HHavThg8)
 
+# 10/30/2019 Castle walls
+After detecting a mountain top, I put towers around it and connect them with walls.
+
+![](https://drive.google.com/uc?id=15OYIxY-KUq-rhtrz4bbfTYVJj1N6zP6M)
+
 # 10/28/2019 Detecting mountains p.2
 After some adjustment, mountains are detected with separate parts "top", "slope" and "perimeter". The tops of mountains are limited by height difference from average, this helps to separate distinct levels of height within a large mountain range.
 
