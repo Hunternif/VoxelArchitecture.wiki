@@ -1,3 +1,8 @@
+# 05/10/2021 Grand castle tower, animation
+Inspired by Zivbot's [Grand Castle Generator](https://www.thingiverse.com/thing:1682427), I'm trying to replicate his approach. So far I've copied his tower designs. Also implemented animation.
+
+![](https://drive.google.com/uc?id=1oqBHxakVL4OZP_8bPHoMnYN5HHavThg8)
+
 # 10/28/2019 Detecting mountains p.2
 After some adjustment, mountains are detected with separate parts "top", "slope" and "perimeter". The tops of mountains are limited by height difference from average, this helps to separate distinct levels of height within a large mountain range.
 
