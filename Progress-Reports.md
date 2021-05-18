@@ -1,3 +1,8 @@
+# 05/19/2021 Grand castle recursive turret
+Towers now have recursive turrets. For now placement is directly copied from Zivbot's code.
+
+![](https://drive.google.com/uc?id=1Rr0z0yqiKybvARmuXwDc5f6o2RruNDQJ)
+
 # 05/10/2021 Grand castle tower, animation
 Inspired by Zivbot's [Grand Castle Generator](https://www.thingiverse.com/thing:1682427), I'm trying to replicate his approach. So far I've copied his tower designs. Also implemented animation.
 
