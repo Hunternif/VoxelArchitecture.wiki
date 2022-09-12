@@ -24,6 +24,8 @@ This convention defines how to position blocks in space and a how to measure dis
 It should be used by default, unless otherwise specified.
 
 > Distance between adjacent blocks is 1.
+>
+> A room of "centric" size 0 occupies 1 block.
 > 
 > A wall of "centric" length 2 will occupy 3 points, i.e. 3 blocks.
 > 
