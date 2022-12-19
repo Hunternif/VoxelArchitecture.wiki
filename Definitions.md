@@ -1,7 +1,7 @@
 **Coordinate axes** are like in Minecraft, i.e. Y is up.
-* X: width
+* X: length
 * Y: height
-* Z: length
+* Z: width
 
 **Rotations** are counterclockwise, 0 degrees is East. (Minecraft rotations are clockwise.) This was done for consistency with mainstream vector math.
 
